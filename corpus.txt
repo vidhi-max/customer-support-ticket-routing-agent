@@ -1,0 +1,6 @@
+password: You can reset your password using the forgot password option.
+login: Try resetting your credentials or clearing cache.
+billing: For billing issues, please contact the support team.
+charged: If you were charged incorrectly, please contact customer support immediately.
+fraud: Please immediately report fraud to customer care.
+
